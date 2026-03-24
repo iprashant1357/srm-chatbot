@@ -1,0 +1,30 @@
+{
+  "tier1": [
+    "gemini-2.5-flash",
+    "gemini-2.5-pro"
+  ],
+  "tier2": [
+    "gemini-2.0-flash",
+    "gemini-2.0-pro",
+    "gemini-1.5-flash"
+  ],
+  "tier3": [],
+  "fallbackStrategy": "tier1 -> tier2",
+  "totalModelsTestedAndRanked": 5,
+  "workingModels": 5,
+  "availableModels": [
+    "gemini-2.5-flash",
+    "gemini-2.5-pro",
+    "gemini-2.0-flash",
+    "gemini-2.0-pro",
+    "gemini-1.5-flash"
+  ],
+  "note": "Using Gemini models.",
+  "testDate": "2026-03-24T00:00:00.000Z",
+  "testResults": {
+    "working": 5,
+    "quotaExceeded": 0,
+    "notFound": 0,
+    "errors": 0
+  }
+}

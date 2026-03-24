@@ -1,0 +1,28 @@
+{
+  "name": "srm-edugide",
+  "version": "2.0.0",
+  "description": "EduGuide - SRM University AI Chatbot with Intelligent Model Fallback Strategy using OpenAI",
+  "main": "server.js",
+  "scripts": {
+    "start": "python3 server.py",
+    "test-models": "node test-models.js",
+    "dev": "python3 server.py"
+  },
+  "keywords": [
+    "chatbot",
+    "openai",
+    "gpt",
+    "srmist",
+    "admissions",
+    "ai",
+    "fallback-strategy"
+  ],
+  "author": "SRM EduGuide Team",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
